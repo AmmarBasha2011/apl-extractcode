@@ -1,0 +1,20 @@
+{
+  "name": "extractcode",
+  "package": "extractcode",
+  "version": "1.0.0",
+  "title": "مكتبة extractcode — مكتبة extractcode للغة APL للغة APL",
+  "description": "مكتبة extractcode للغة APL. كلمات عربية للغة APL تلف حزمة extractcode.",
+  "entry": "extractcode_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "extractcode"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "extractcode"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-extractcode"
+}
