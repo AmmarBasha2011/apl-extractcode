@@ -3,7 +3,7 @@
  "package": "extractcode",
  "version": "1.0.0",
  "title": "مكتبة extractcode للغة APL",
- "description": "مكتبة extractcode للغة APL. كلمات عربية للغة APL تلف حزمة extractcode.",
+ "description": "فكّ ضغط الأرشيفات بصيغ متعددة بأسماء عربية: استخراج الملفات وإزالة الامتدادات.",
  "entry": "extractcode_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
